@@ -1,0 +1,1526 @@
+{
+  "dataset": "641940c7d869",
+  "mining_agreement": {
+    "apriori": {
+      "itemsets": [
+        {
+          "items": [
+            "/"
+          ],
+          "count": 139,
+          "support": 0.1431513903192585
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown"
+          ],
+          "count": 211,
+          "support": 0.21730175077239958
+        },
+        {
+          "items": [
+            "/history/apollo/apollo-13/apollo-13.html"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/history/apollo/apollo.html"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/htbin/cdt_main.pl"
+          ],
+          "count": 57,
+          "support": 0.05870236869207003
+        },
+        {
+          "items": [
+            "/icons/blank.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/icons/menu.xbm"
+          ],
+          "count": 70,
+          "support": 0.07209062821833162
+        },
+        {
+          "items": [
+            "/icons/text.xbm"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/ksc.html"
+          ],
+          "count": 120,
+          "support": 0.12358393408856849
+        },
+        {
+          "items": [
+            "/shuttle/countdown/"
+          ],
+          "count": 384,
+          "support": 0.39546858908341914
+        },
+        {
+          "items": [
+            "/shuttle/countdown/countdown.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 125,
+          "support": 0.12873326467559218
+        },
+        {
+          "items": [
+            "/shuttle/missions/missions.html"
+          ],
+          "count": 119,
+          "support": 0.12255406797116375
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 218,
+          "support": 0.22451081359423275
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 177,
+          "support": 0.1822863027806385
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/movies/movies.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/",
+            "/shuttle/countdown/"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/"
+          ],
+          "count": 186,
+          "support": 0.19155509783728114
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 91,
+          "support": 0.0937178166838311
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 85,
+          "support": 0.08753861997940268
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 61,
+          "support": 0.06282183316168898
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 123,
+          "support": 0.1266735324407827
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 129,
+          "support": 0.13285272914521112
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 68,
+          "support": 0.07003089598352215
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 81,
+          "support": 0.08341915550978372
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 79,
+          "support": 0.08135942327497425
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        }
+      ],
+      "transaction_count": 971,
+      "min_count": 49,
+      "elapsed_ns": 52352382,
+      "statistics": {
+        "candidates_generated": 143,
+        "candidates_pruned": 2,
+        "database_scans": 3,
+        "frequent_itemsets": 32,
+        "operations": 138067
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    },
+    "eclat": {
+      "itemsets": [
+        {
+          "items": [
+            "/"
+          ],
+          "count": 139,
+          "support": 0.1431513903192585
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown"
+          ],
+          "count": 211,
+          "support": 0.21730175077239958
+        },
+        {
+          "items": [
+            "/history/apollo/apollo-13/apollo-13.html"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/history/apollo/apollo.html"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/htbin/cdt_main.pl"
+          ],
+          "count": 57,
+          "support": 0.05870236869207003
+        },
+        {
+          "items": [
+            "/icons/blank.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/icons/menu.xbm"
+          ],
+          "count": 70,
+          "support": 0.07209062821833162
+        },
+        {
+          "items": [
+            "/icons/text.xbm"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/ksc.html"
+          ],
+          "count": 120,
+          "support": 0.12358393408856849
+        },
+        {
+          "items": [
+            "/shuttle/countdown/"
+          ],
+          "count": 384,
+          "support": 0.39546858908341914
+        },
+        {
+          "items": [
+            "/shuttle/countdown/countdown.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 125,
+          "support": 0.12873326467559218
+        },
+        {
+          "items": [
+            "/shuttle/missions/missions.html"
+          ],
+          "count": 119,
+          "support": 0.12255406797116375
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 218,
+          "support": 0.22451081359423275
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 177,
+          "support": 0.1822863027806385
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/movies/movies.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/",
+            "/shuttle/countdown/"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/"
+          ],
+          "count": 186,
+          "support": 0.19155509783728114
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 91,
+          "support": 0.0937178166838311
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 85,
+          "support": 0.08753861997940268
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 61,
+          "support": 0.06282183316168898
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 123,
+          "support": 0.1266735324407827
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 129,
+          "support": 0.13285272914521112
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 68,
+          "support": 0.07003089598352215
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 81,
+          "support": 0.08341915550978372
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 79,
+          "support": 0.08135942327497425
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        }
+      ],
+      "transaction_count": 971,
+      "min_count": 49,
+      "elapsed_ns": 1681660,
+      "statistics": {
+        "intersections": 143,
+        "search_nodes": 32,
+        "pruned_branches": 128,
+        "recursion_depth": 3,
+        "frequent_itemsets": 32,
+        "operations": 1178
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    },
+    "fp_growth": {
+      "itemsets": [
+        {
+          "items": [
+            "/"
+          ],
+          "count": 139,
+          "support": 0.1431513903192585
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown"
+          ],
+          "count": 211,
+          "support": 0.21730175077239958
+        },
+        {
+          "items": [
+            "/history/apollo/apollo-13/apollo-13.html"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/history/apollo/apollo.html"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/htbin/cdt_main.pl"
+          ],
+          "count": 57,
+          "support": 0.05870236869207003
+        },
+        {
+          "items": [
+            "/icons/blank.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/icons/menu.xbm"
+          ],
+          "count": 70,
+          "support": 0.07209062821833162
+        },
+        {
+          "items": [
+            "/icons/text.xbm"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/ksc.html"
+          ],
+          "count": 120,
+          "support": 0.12358393408856849
+        },
+        {
+          "items": [
+            "/shuttle/countdown/"
+          ],
+          "count": 384,
+          "support": 0.39546858908341914
+        },
+        {
+          "items": [
+            "/shuttle/countdown/countdown.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 125,
+          "support": 0.12873326467559218
+        },
+        {
+          "items": [
+            "/shuttle/missions/missions.html"
+          ],
+          "count": 119,
+          "support": 0.12255406797116375
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 218,
+          "support": 0.22451081359423275
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 177,
+          "support": 0.1822863027806385
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/movies/movies.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/",
+            "/shuttle/countdown/"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/"
+          ],
+          "count": 186,
+          "support": 0.19155509783728114
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 91,
+          "support": 0.0937178166838311
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 85,
+          "support": 0.08753861997940268
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 61,
+          "support": 0.06282183316168898
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 123,
+          "support": 0.1266735324407827
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 129,
+          "support": 0.13285272914521112
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 68,
+          "support": 0.07003089598352215
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 81,
+          "support": 0.08341915550978372
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 79,
+          "support": 0.08135942327497425
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        }
+      ],
+      "transaction_count": 971,
+      "min_count": 49,
+      "elapsed_ns": 4919323,
+      "statistics": {
+        "tree_nodes": 384,
+        "conditional_trees": 20,
+        "frequent_itemsets": 32,
+        "operations": 3851
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    }
+  },
+  "small_exact_comparison": [
+    {
+      "method": "frequency",
+      "selected_pages": [
+        "/shuttle/countdown/",
+        "/shuttle/countdown/liftoff.html"
+      ],
+      "covered_sessions": 17,
+      "total_sessions": 30,
+      "coverage": 0.5666666666666667,
+      "iterations": [
+        {
+          "page": "/shuttle/countdown/",
+          "newly_covered": 14,
+          "total_covered": 14
+        },
+        {
+          "page": "/shuttle/countdown/liftoff.html",
+          "newly_covered": 3,
+          "total_covered": 17
+        }
+      ],
+      "elapsed_ns": 159774,
+      "combinations": 231,
+      "status": "complete"
+    },
+    {
+      "method": "greedy",
+      "selected_pages": [
+        "/shuttle/countdown/",
+        "/shuttle/countdown/liftoff.html"
+      ],
+      "covered_sessions": 17,
+      "total_sessions": 30,
+      "coverage": 0.5666666666666667,
+      "iterations": [
+        {
+          "page": "/shuttle/countdown/",
+          "newly_covered": 14,
+          "total_covered": 14
+        },
+        {
+          "page": "/shuttle/countdown/liftoff.html",
+          "newly_covered": 3,
+          "total_covered": 17
+        }
+      ],
+      "elapsed_ns": 71145,
+      "combinations": 231,
+      "status": "complete"
+    },
+    {
+      "method": "exact",
+      "selected_pages": [
+        "/shuttle/countdown/",
+        "/shuttle/countdown/liftoff.html"
+      ],
+      "covered_sessions": 17,
+      "total_sessions": 30,
+      "coverage": 0.5666666666666667,
+      "iterations": [],
+      "elapsed_ns": 406665,
+      "combinations": 231,
+      "status": "complete"
+    }
+  ],
+  "sampling": {
+    "status": "complete",
+    "approximate": true,
+    "error_domain": "union of exact and sampled frequent patterns; absent patterns estimated as zero",
+    "exact": {
+      "itemsets": [
+        {
+          "items": [
+            "/"
+          ],
+          "count": 139,
+          "support": 0.1431513903192585
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown"
+          ],
+          "count": 211,
+          "support": 0.21730175077239958
+        },
+        {
+          "items": [
+            "/history/apollo/apollo-13/apollo-13.html"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/history/apollo/apollo.html"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/htbin/cdt_main.pl"
+          ],
+          "count": 57,
+          "support": 0.05870236869207003
+        },
+        {
+          "items": [
+            "/icons/blank.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/icons/menu.xbm"
+          ],
+          "count": 70,
+          "support": 0.07209062821833162
+        },
+        {
+          "items": [
+            "/icons/text.xbm"
+          ],
+          "count": 49,
+          "support": 0.05046343975283213
+        },
+        {
+          "items": [
+            "/ksc.html"
+          ],
+          "count": 120,
+          "support": 0.12358393408856849
+        },
+        {
+          "items": [
+            "/shuttle/countdown/"
+          ],
+          "count": 384,
+          "support": 0.39546858908341914
+        },
+        {
+          "items": [
+            "/shuttle/countdown/countdown.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 125,
+          "support": 0.12873326467559218
+        },
+        {
+          "items": [
+            "/shuttle/missions/missions.html"
+          ],
+          "count": 119,
+          "support": 0.12255406797116375
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 218,
+          "support": 0.22451081359423275
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 177,
+          "support": 0.1822863027806385
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/movies/movies.html"
+          ],
+          "count": 53,
+          "support": 0.05458290422245108
+        },
+        {
+          "items": [
+            "/",
+            "/shuttle/countdown/"
+          ],
+          "count": 58,
+          "support": 0.05973223480947477
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/"
+          ],
+          "count": 186,
+          "support": 0.19155509783728114
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 91,
+          "support": 0.0937178166838311
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 85,
+          "support": 0.08753861997940268
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 69,
+          "support": 0.07106076210092688
+        },
+        {
+          "items": [
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/countdown/liftoff.html"
+          ],
+          "count": 61,
+          "support": 0.06282183316168898
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 123,
+          "support": 0.1266735324407827
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 129,
+          "support": 0.13285272914521112
+        },
+        {
+          "items": [
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 68,
+          "support": 0.07003089598352215
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html"
+          ],
+          "count": 81,
+          "support": 0.08341915550978372
+        },
+        {
+          "items": [
+            "/cgi-bin/imagemap/countdown",
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 79,
+          "support": 0.08135942327497425
+        },
+        {
+          "items": [
+            "/icons/blank.xbm",
+            "/icons/image.xbm",
+            "/icons/menu.xbm"
+          ],
+          "count": 54,
+          "support": 0.055612770339855816
+        },
+        {
+          "items": [
+            "/shuttle/countdown/",
+            "/shuttle/missions/sts-71/images/images.html",
+            "/shuttle/missions/sts-71/mission-sts-71.html"
+          ],
+          "count": 55,
+          "support": 0.05664263645726056
+        }
+      ],
+      "transaction_count": 971,
+      "min_count": 49,
+      "elapsed_ns": 1471071,
+      "statistics": {
+        "intersections": 143,
+        "search_nodes": 32,
+        "pruned_branches": 128,
+        "recursion_depth": 3,
+        "frequent_itemsets": 32,
+        "operations": 1178
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    },
+    "trials": [
+      {
+        "fraction": 0.05,
+        "trial": 0,
+        "seed": 42,
+        "sample_size": 49,
+        "precision": 0.39473684210526316,
+        "recall": 0.9375,
+        "f1": 0.5555555555555556,
+        "mean_absolute_support_error": 0.05788429607761666,
+        "elapsed_ns": 296104,
+        "speedup": 4.968088914705644,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.05,
+        "trial": 1,
+        "seed": 43,
+        "sample_size": 49,
+        "precision": 0.4339622641509434,
+        "recall": 0.71875,
+        "f1": 0.5411764705882353,
+        "mean_absolute_support_error": 0.050692939213491446,
+        "elapsed_ns": 206494,
+        "speedup": 7.124037502300309,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.05,
+        "trial": 2,
+        "seed": 44,
+        "sample_size": 49,
+        "precision": 0.5128205128205128,
+        "recall": 0.625,
+        "f1": 0.5633802816901409,
+        "mean_absolute_support_error": 0.06462275950544996,
+        "elapsed_ns": 203697,
+        "speedup": 7.221858937539581,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.05,
+        "trial": 3,
+        "seed": 45,
+        "sample_size": 49,
+        "precision": 0.36486486486486486,
+        "recall": 0.84375,
+        "f1": 0.5094339622641509,
+        "mean_absolute_support_error": 0.06774848280315138,
+        "elapsed_ns": 385113,
+        "speedup": 3.8198424877892982,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.05,
+        "trial": 4,
+        "seed": 46,
+        "sample_size": 49,
+        "precision": 0.72,
+        "recall": 0.5625,
+        "f1": 0.631578947368421,
+        "mean_absolute_support_error": 0.05190611458082401,
+        "elapsed_ns": 225740,
+        "speedup": 6.516660760166563,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.1,
+        "trial": 0,
+        "seed": 42,
+        "sample_size": 97,
+        "precision": 0.6078431372549019,
+        "recall": 0.96875,
+        "f1": 0.7469879518072288,
+        "mean_absolute_support_error": 0.038244294696883695,
+        "elapsed_ns": 561679,
+        "speedup": 2.6190599969021453,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.1,
+        "trial": 1,
+        "seed": 43,
+        "sample_size": 97,
+        "precision": 0.6976744186046512,
+        "recall": 0.9375,
+        "f1": 0.8000000000000002,
+        "mean_absolute_support_error": 0.028902077781434804,
+        "elapsed_ns": 277237,
+        "speedup": 5.306185682286275,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.1,
+        "trial": 2,
+        "seed": 44,
+        "sample_size": 97,
+        "precision": 0.5526315789473685,
+        "recall": 0.65625,
+        "f1": 0.6,
+        "mean_absolute_support_error": 0.046350475595336504,
+        "elapsed_ns": 262801,
+        "speedup": 5.597661348320592,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.1,
+        "trial": 3,
+        "seed": 45,
+        "sample_size": 97,
+        "precision": 0.5535714285714286,
+        "recall": 0.96875,
+        "f1": 0.7045454545454546,
+        "mean_absolute_support_error": 0.0419171714947811,
+        "elapsed_ns": 429478,
+        "speedup": 3.425253447208006,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.1,
+        "trial": 4,
+        "seed": 46,
+        "sample_size": 97,
+        "precision": 0.7297297297297297,
+        "recall": 0.84375,
+        "f1": 0.7826086956521738,
+        "mean_absolute_support_error": 0.03668006958800805,
+        "elapsed_ns": 278740,
+        "speedup": 5.277574083375188,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.25,
+        "trial": 0,
+        "seed": 42,
+        "sample_size": 243,
+        "precision": 0.8205128205128205,
+        "recall": 1.0,
+        "f1": 0.9014084507042254,
+        "mean_absolute_support_error": 0.02148102724064886,
+        "elapsed_ns": 517024,
+        "speedup": 2.8452663706133565,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.25,
+        "trial": 1,
+        "seed": 43,
+        "sample_size": 243,
+        "precision": 0.8857142857142857,
+        "recall": 0.96875,
+        "f1": 0.9253731343283582,
+        "mean_absolute_support_error": 0.017898338510918134,
+        "elapsed_ns": 481366,
+        "speedup": 3.0560342857617697,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.25,
+        "trial": 2,
+        "seed": 44,
+        "sample_size": 243,
+        "precision": 0.896551724137931,
+        "recall": 0.8125,
+        "f1": 0.8524590163934426,
+        "mean_absolute_support_error": 0.021483213061196813,
+        "elapsed_ns": 421553,
+        "speedup": 3.4896466162024704,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.25,
+        "trial": 3,
+        "seed": 45,
+        "sample_size": 243,
+        "precision": 0.7073170731707317,
+        "recall": 0.90625,
+        "f1": 0.7945205479452054,
+        "mean_absolute_support_error": 0.03097342575543743,
+        "elapsed_ns": 744277,
+        "speedup": 1.9765100896574797,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.25,
+        "trial": 4,
+        "seed": 46,
+        "sample_size": 243,
+        "precision": 0.9259259259259259,
+        "recall": 0.78125,
+        "f1": 0.847457627118644,
+        "mean_absolute_support_error": 0.022427198238133664,
+        "elapsed_ns": 515211,
+        "speedup": 2.8552787110523647,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.5,
+        "trial": 0,
+        "seed": 42,
+        "sample_size": 486,
+        "precision": 0.9117647058823529,
+        "recall": 0.96875,
+        "f1": 0.9393939393939394,
+        "mean_absolute_support_error": 0.011984166338211423,
+        "elapsed_ns": 1366091,
+        "speedup": 1.076847003603713,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.5,
+        "trial": 1,
+        "seed": 43,
+        "sample_size": 486,
+        "precision": 0.8857142857142857,
+        "recall": 0.96875,
+        "f1": 0.9253731343283582,
+        "mean_absolute_support_error": 0.013718245206083885,
+        "elapsed_ns": 959326,
+        "speedup": 1.533442229231773,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.5,
+        "trial": 2,
+        "seed": 44,
+        "sample_size": 486,
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1": 0.9375,
+        "mean_absolute_support_error": 0.013322319175728167,
+        "elapsed_ns": 1163415,
+        "speedup": 1.2644421809930249,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.5,
+        "trial": 3,
+        "seed": 45,
+        "sample_size": 486,
+        "precision": 0.8611111111111112,
+        "recall": 0.96875,
+        "f1": 0.911764705882353,
+        "mean_absolute_support_error": 0.014856600507132606,
+        "elapsed_ns": 952334,
+        "speedup": 1.5447007037446947,
+        "status": "complete"
+      },
+      {
+        "fraction": 0.5,
+        "trial": 4,
+        "seed": 46,
+        "sample_size": 486,
+        "precision": 1.0,
+        "recall": 0.78125,
+        "f1": 0.8771929824561403,
+        "mean_absolute_support_error": 0.019677051679783685,
+        "elapsed_ns": 948486,
+        "speedup": 1.550967541956339,
+        "status": "complete"
+      },
+      {
+        "fraction": 1.0,
+        "trial": 0,
+        "seed": 42,
+        "sample_size": 971,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_absolute_support_error": 0.0,
+        "elapsed_ns": 2855977,
+        "speedup": 0.5150850304466738,
+        "status": "complete"
+      },
+      {
+        "fraction": 1.0,
+        "trial": 1,
+        "seed": 43,
+        "sample_size": 971,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_absolute_support_error": 0.0,
+        "elapsed_ns": 3122034,
+        "speedup": 0.47118993579185875,
+        "status": "complete"
+      },
+      {
+        "fraction": 1.0,
+        "trial": 2,
+        "seed": 44,
+        "sample_size": 971,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_absolute_support_error": 0.0,
+        "elapsed_ns": 2743894,
+        "speedup": 0.536125302216485,
+        "status": "complete"
+      },
+      {
+        "fraction": 1.0,
+        "trial": 3,
+        "seed": 45,
+        "sample_size": 971,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_absolute_support_error": 0.0,
+        "elapsed_ns": 1558287,
+        "speedup": 0.9440308492594753,
+        "status": "complete"
+      },
+      {
+        "fraction": 1.0,
+        "trial": 4,
+        "seed": 46,
+        "sample_size": 971,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_absolute_support_error": 0.0,
+        "elapsed_ns": 1848720,
+        "speedup": 0.7957240685447229,
+        "status": "complete"
+      }
+    ],
+    "aggregates": [
+      {
+        "fraction": 0.05,
+        "completed_trials": 5,
+        "precision": 0.4852768967883168,
+        "precision_stddev": 0.14246344831403673,
+        "recall": 0.7375,
+        "recall_stddev": 0.15404696929832798,
+        "f1": 0.5602250434933007,
+        "f1_stddev": 0.04490468045216762,
+        "mean_absolute_support_error": 0.05857091843610669,
+        "mean_absolute_support_error_stddev": 0.007546623174711406,
+        "elapsed_ns": 263429.6,
+        "elapsed_ns_stddev": 77628.31031460108,
+        "speedup": 5.930097720500279,
+        "speedup_stddev": 1.4846576653832197
+      },
+      {
+        "fraction": 0.1,
+        "completed_trials": 5,
+        "precision": 0.628290058621616,
+        "precision_stddev": 0.08189833957619284,
+        "recall": 0.875,
+        "recall_stddev": 0.13258252147247765,
+        "f1": 0.7268284204009715,
+        "f1_stddev": 0.0797713994226008,
+        "mean_absolute_support_error": 0.03841881783128883,
+        "mean_absolute_support_error_stddev": 0.00649560848179941,
+        "elapsed_ns": 361987,
+        "elapsed_ns_stddev": 130750.16065955712,
+        "speedup": 4.445146911618441,
+        "speedup_stddev": 1.3357945562963816
+      },
+      {
+        "fraction": 0.25,
+        "completed_trials": 5,
+        "precision": 0.8472043658923389,
+        "precision_stddev": 0.08717246263063919,
+        "recall": 0.89375,
+        "recall_stddev": 0.09529969176235567,
+        "f1": 0.8642437552979751,
+        "f1_stddev": 0.05099018380810627,
+        "mean_absolute_support_error": 0.02285264056126698,
+        "mean_absolute_support_error_stddev": 0.004858752847323769,
+        "elapsed_ns": 535886.2,
+        "elapsed_ns_stddev": 122733.96518364425,
+        "speedup": 2.844547214657488,
+        "speedup_stddev": 0.5510181829341941
+      },
+      {
+        "fraction": 0.5,
+        "completed_trials": 5,
+        "precision": 0.91921802054155,
+        "precision_stddev": 0.053419153981709815,
+        "recall": 0.925,
+        "recall_stddev": 0.08149003006503311,
+        "f1": 0.9182449524121582,
+        "f1_stddev": 0.025475995160900457,
+        "mean_absolute_support_error": 0.014711676581387953,
+        "mean_absolute_support_error_stddev": 0.0029594123080754894,
+        "elapsed_ns": 1077930.4,
+        "elapsed_ns_stddev": 185028.0116044595,
+        "speedup": 1.394079931905909,
+        "speedup_stddev": 0.21457217100169762
+      },
+      {
+        "fraction": 1.0,
+        "completed_trials": 5,
+        "precision": 1.0,
+        "precision_stddev": 0.0,
+        "recall": 1.0,
+        "recall_stddev": 0.0,
+        "f1": 1.0,
+        "f1_stddev": 0.0,
+        "mean_absolute_support_error": 0.0,
+        "mean_absolute_support_error_stddev": 0.0,
+        "elapsed_ns": 2425782.4,
+        "elapsed_ns_stddev": 681281.5051322764,
+        "speedup": 0.6524310372518431,
+        "speedup_stddev": 0.20664137389802748
+      }
+    ]
+  }
+}

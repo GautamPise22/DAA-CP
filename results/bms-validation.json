@@ -1,0 +1,821 @@
+{
+  "operation_budget": 10000000,
+  "results": {
+    "apriori": {
+      "itemsets": [
+        {
+          "items": [
+            "10295"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10307"
+          ],
+          "count": 623,
+          "support": 0.0623
+        },
+        {
+          "items": [
+            "10311"
+          ],
+          "count": 664,
+          "support": 0.0664
+        },
+        {
+          "items": [
+            "10315"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10877"
+          ],
+          "count": 236,
+          "support": 0.0236
+        },
+        {
+          "items": [
+            "12339"
+          ],
+          "count": 223,
+          "support": 0.0223
+        },
+        {
+          "items": [
+            "12355"
+          ],
+          "count": 239,
+          "support": 0.0239
+        },
+        {
+          "items": [
+            "12411"
+          ],
+          "count": 203,
+          "support": 0.0203
+        },
+        {
+          "items": [
+            "12431"
+          ],
+          "count": 215,
+          "support": 0.0215
+        },
+        {
+          "items": [
+            "12463"
+          ],
+          "count": 252,
+          "support": 0.0252
+        },
+        {
+          "items": [
+            "12479"
+          ],
+          "count": 218,
+          "support": 0.0218
+        },
+        {
+          "items": [
+            "12483"
+          ],
+          "count": 361,
+          "support": 0.0361
+        },
+        {
+          "items": [
+            "12487"
+          ],
+          "count": 520,
+          "support": 0.052
+        },
+        {
+          "items": [
+            "12559"
+          ],
+          "count": 284,
+          "support": 0.0284
+        },
+        {
+          "items": [
+            "12567"
+          ],
+          "count": 275,
+          "support": 0.0275
+        },
+        {
+          "items": [
+            "12621"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12627"
+          ],
+          "count": 200,
+          "support": 0.02
+        },
+        {
+          "items": [
+            "12663"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12679"
+          ],
+          "count": 343,
+          "support": 0.0343
+        },
+        {
+          "items": [
+            "12691"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12695"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12703"
+          ],
+          "count": 365,
+          "support": 0.0365
+        },
+        {
+          "items": [
+            "12715"
+          ],
+          "count": 229,
+          "support": 0.0229
+        },
+        {
+          "items": [
+            "12723"
+          ],
+          "count": 226,
+          "support": 0.0226
+        },
+        {
+          "items": [
+            "12783"
+          ],
+          "count": 219,
+          "support": 0.0219
+        },
+        {
+          "items": [
+            "12795"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12819"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12827"
+          ],
+          "count": 201,
+          "support": 0.0201
+        },
+        {
+          "items": [
+            "12831"
+          ],
+          "count": 240,
+          "support": 0.024
+        },
+        {
+          "items": [
+            "12875"
+          ],
+          "count": 286,
+          "support": 0.0286
+        },
+        {
+          "items": [
+            "12895"
+          ],
+          "count": 892,
+          "support": 0.0892
+        },
+        {
+          "items": [
+            "33449"
+          ],
+          "count": 305,
+          "support": 0.0305
+        },
+        {
+          "items": [
+            "33469"
+          ],
+          "count": 285,
+          "support": 0.0285
+        },
+        {
+          "items": [
+            "10295",
+            "10307"
+          ],
+          "count": 254,
+          "support": 0.0254
+        },
+        {
+          "items": [
+            "10295",
+            "10311"
+          ],
+          "count": 217,
+          "support": 0.0217
+        },
+        {
+          "items": [
+            "12483",
+            "12487"
+          ],
+          "count": 200,
+          "support": 0.02
+        }
+      ],
+      "transaction_count": 10000,
+      "min_count": 200,
+      "elapsed_ns": 2215476461,
+      "statistics": {
+        "candidates_generated": 529,
+        "candidates_pruned": 1,
+        "database_scans": 3,
+        "frequent_itemsets": 36,
+        "operations": 5290567
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    },
+    "eclat": {
+      "itemsets": [
+        {
+          "items": [
+            "10295"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10307"
+          ],
+          "count": 623,
+          "support": 0.0623
+        },
+        {
+          "items": [
+            "10311"
+          ],
+          "count": 664,
+          "support": 0.0664
+        },
+        {
+          "items": [
+            "10315"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10877"
+          ],
+          "count": 236,
+          "support": 0.0236
+        },
+        {
+          "items": [
+            "12339"
+          ],
+          "count": 223,
+          "support": 0.0223
+        },
+        {
+          "items": [
+            "12355"
+          ],
+          "count": 239,
+          "support": 0.0239
+        },
+        {
+          "items": [
+            "12411"
+          ],
+          "count": 203,
+          "support": 0.0203
+        },
+        {
+          "items": [
+            "12431"
+          ],
+          "count": 215,
+          "support": 0.0215
+        },
+        {
+          "items": [
+            "12463"
+          ],
+          "count": 252,
+          "support": 0.0252
+        },
+        {
+          "items": [
+            "12479"
+          ],
+          "count": 218,
+          "support": 0.0218
+        },
+        {
+          "items": [
+            "12483"
+          ],
+          "count": 361,
+          "support": 0.0361
+        },
+        {
+          "items": [
+            "12487"
+          ],
+          "count": 520,
+          "support": 0.052
+        },
+        {
+          "items": [
+            "12559"
+          ],
+          "count": 284,
+          "support": 0.0284
+        },
+        {
+          "items": [
+            "12567"
+          ],
+          "count": 275,
+          "support": 0.0275
+        },
+        {
+          "items": [
+            "12621"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12627"
+          ],
+          "count": 200,
+          "support": 0.02
+        },
+        {
+          "items": [
+            "12663"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12679"
+          ],
+          "count": 343,
+          "support": 0.0343
+        },
+        {
+          "items": [
+            "12691"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12695"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12703"
+          ],
+          "count": 365,
+          "support": 0.0365
+        },
+        {
+          "items": [
+            "12715"
+          ],
+          "count": 229,
+          "support": 0.0229
+        },
+        {
+          "items": [
+            "12723"
+          ],
+          "count": 226,
+          "support": 0.0226
+        },
+        {
+          "items": [
+            "12783"
+          ],
+          "count": 219,
+          "support": 0.0219
+        },
+        {
+          "items": [
+            "12795"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12819"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12827"
+          ],
+          "count": 201,
+          "support": 0.0201
+        },
+        {
+          "items": [
+            "12831"
+          ],
+          "count": 240,
+          "support": 0.024
+        },
+        {
+          "items": [
+            "12875"
+          ],
+          "count": 286,
+          "support": 0.0286
+        },
+        {
+          "items": [
+            "12895"
+          ],
+          "count": 892,
+          "support": 0.0892
+        },
+        {
+          "items": [
+            "33449"
+          ],
+          "count": 305,
+          "support": 0.0305
+        },
+        {
+          "items": [
+            "33469"
+          ],
+          "count": 285,
+          "support": 0.0285
+        },
+        {
+          "items": [
+            "10295",
+            "10307"
+          ],
+          "count": 254,
+          "support": 0.0254
+        },
+        {
+          "items": [
+            "10295",
+            "10311"
+          ],
+          "count": 217,
+          "support": 0.0217
+        },
+        {
+          "items": [
+            "12483",
+            "12487"
+          ],
+          "count": 200,
+          "support": 0.02
+        }
+      ],
+      "transaction_count": 10000,
+      "min_count": 200,
+      "elapsed_ns": 19563718,
+      "statistics": {
+        "intersections": 529,
+        "search_nodes": 36,
+        "pruned_branches": 526,
+        "recursion_depth": 2,
+        "frequent_itemsets": 36,
+        "operations": 10601
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    },
+    "fp_growth": {
+      "itemsets": [
+        {
+          "items": [
+            "10295"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10307"
+          ],
+          "count": 623,
+          "support": 0.0623
+        },
+        {
+          "items": [
+            "10311"
+          ],
+          "count": 664,
+          "support": 0.0664
+        },
+        {
+          "items": [
+            "10315"
+          ],
+          "count": 519,
+          "support": 0.0519
+        },
+        {
+          "items": [
+            "10877"
+          ],
+          "count": 236,
+          "support": 0.0236
+        },
+        {
+          "items": [
+            "12339"
+          ],
+          "count": 223,
+          "support": 0.0223
+        },
+        {
+          "items": [
+            "12355"
+          ],
+          "count": 239,
+          "support": 0.0239
+        },
+        {
+          "items": [
+            "12411"
+          ],
+          "count": 203,
+          "support": 0.0203
+        },
+        {
+          "items": [
+            "12431"
+          ],
+          "count": 215,
+          "support": 0.0215
+        },
+        {
+          "items": [
+            "12463"
+          ],
+          "count": 252,
+          "support": 0.0252
+        },
+        {
+          "items": [
+            "12479"
+          ],
+          "count": 218,
+          "support": 0.0218
+        },
+        {
+          "items": [
+            "12483"
+          ],
+          "count": 361,
+          "support": 0.0361
+        },
+        {
+          "items": [
+            "12487"
+          ],
+          "count": 520,
+          "support": 0.052
+        },
+        {
+          "items": [
+            "12559"
+          ],
+          "count": 284,
+          "support": 0.0284
+        },
+        {
+          "items": [
+            "12567"
+          ],
+          "count": 275,
+          "support": 0.0275
+        },
+        {
+          "items": [
+            "12621"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12627"
+          ],
+          "count": 200,
+          "support": 0.02
+        },
+        {
+          "items": [
+            "12663"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12679"
+          ],
+          "count": 343,
+          "support": 0.0343
+        },
+        {
+          "items": [
+            "12691"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12695"
+          ],
+          "count": 368,
+          "support": 0.0368
+        },
+        {
+          "items": [
+            "12703"
+          ],
+          "count": 365,
+          "support": 0.0365
+        },
+        {
+          "items": [
+            "12715"
+          ],
+          "count": 229,
+          "support": 0.0229
+        },
+        {
+          "items": [
+            "12723"
+          ],
+          "count": 226,
+          "support": 0.0226
+        },
+        {
+          "items": [
+            "12783"
+          ],
+          "count": 219,
+          "support": 0.0219
+        },
+        {
+          "items": [
+            "12795"
+          ],
+          "count": 228,
+          "support": 0.0228
+        },
+        {
+          "items": [
+            "12819"
+          ],
+          "count": 301,
+          "support": 0.0301
+        },
+        {
+          "items": [
+            "12827"
+          ],
+          "count": 201,
+          "support": 0.0201
+        },
+        {
+          "items": [
+            "12831"
+          ],
+          "count": 240,
+          "support": 0.024
+        },
+        {
+          "items": [
+            "12875"
+          ],
+          "count": 286,
+          "support": 0.0286
+        },
+        {
+          "items": [
+            "12895"
+          ],
+          "count": 892,
+          "support": 0.0892
+        },
+        {
+          "items": [
+            "33449"
+          ],
+          "count": 305,
+          "support": 0.0305
+        },
+        {
+          "items": [
+            "33469"
+          ],
+          "count": 285,
+          "support": 0.0285
+        },
+        {
+          "items": [
+            "10295",
+            "10307"
+          ],
+          "count": 254,
+          "support": 0.0254
+        },
+        {
+          "items": [
+            "10295",
+            "10311"
+          ],
+          "count": 217,
+          "support": 0.0217
+        },
+        {
+          "items": [
+            "12483",
+            "12487"
+          ],
+          "count": 200,
+          "support": 0.02
+        }
+      ],
+      "transaction_count": 10000,
+      "min_count": 200,
+      "elapsed_ns": 36848202,
+      "statistics": {
+        "tree_nodes": 2178,
+        "conditional_trees": 33,
+        "frequent_itemsets": 36,
+        "operations": 25361
+      },
+      "status": "complete",
+      "max_itemset_size": 3,
+      "size_restricted": true
+    }
+  }
+}

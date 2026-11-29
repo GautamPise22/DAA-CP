@@ -1,0 +1,25 @@
+[project]
+name = "logscope"
+version = "0.1.0"
+description = "Web Server Log Analytics and Frequent Pattern Mining Using Efficient Algorithmic Strategies"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pydantic>=2,<3", "duckdb>=1.1,<3", "pyarrow>=18,<27", "python-multipart>=0.0.18"]
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.9"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["backend/tests"]
+[tool.ruff]
+line-length = 110
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E402"]
