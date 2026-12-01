@@ -1,6 +1,8 @@
 # Implementation progress
 ## Current status
-Working local application implemented in the repository root. All eight implementation phases were followed. Final checks: 71 backend tests and eight frontend tests passed; Python lint, ESLint, TypeScript and production build passed. The core vertical slice has been exercised on actual NASA and BMS prefixes. Visual browser verification is blocked by the desktop browser service failing initialization (Statsig timeout); no screenshot or successful browser click-through is claimed. Full-dataset scalability is deliberately pending.
+Updated 2 December 2026. A working local application has been implemented and exercised on actual NASA and BMS prefixes. Current verification passes 79 backend tests (including eight launcher tests) and 13 frontend tests. Saved benchmarks contain 90 configurations: 86 complete, two exact searches rejected by the combination budget and two operation-limited Apriori configurations. Focused browser checks cover the overview, filtering, mining comparisons, dataset selection, dark/light mode and compact navigation. Full-month scalability and automated browser regression remain pending.
+
+The current UI uses a neutral native-style sidebar, curved surfaces, labelled colour semantics, direct page headings and a monochrome log-entry icon. The earlier navy design and browser-service outage below are historical stages, not the current interface or validation state. The consolidated report is PROJECT_REPORT.md; its editable copy is LogScope_Project_Report.docx.
 
 ## Phase 1 — Foundation
 Files: AGENTS.md, pyproject.toml, requirements.lock.txt, .env.example, .gitignore, Makefile, README.md, backend/config.py, frontend/package.json, Vite/TypeScript/ESLint configuration, docs/IMPLEMENTATION_PLAN.md, scripts/download_datasets.py.
@@ -43,13 +45,13 @@ Limitations/next: jobs/mining results are session-local; benchmark/dataset files
 ## Phase 7 — Frontend
 Files: frontend/src/pages/*, components/*, hooks/useData.ts, services/api.ts, visualizations/Education.tsx, App.tsx, style.css.
 Features: nine live views, neutral/blue responsive light/dark shell, actual analytics charts and request filters, local uploads/preprocessing, sessions, mining comparison/export, rules thresholds/search/sort, interactive directed graph, greedy/exact comparisons, benchmark charts/exports, sampling trials, five controlled educational walkthroughs, documentation.
-Validation: TypeScript, ESLint, production build and eight client/render-state tests. Dependency advisory scan was addressed by updating Vitest and explicitly declaring Recharts' react-is peer; audit returned zero vulnerabilities.
-Limitations/next: full browser visual/click QA unavailable due desktop browser service initialization failure. No visual pass is claimed.
+Initial validation: TypeScript, ESLint, production build and eight client/render-state tests; the suite now contains 13 passing tests. Dependency advisory scan was addressed by updating Vitest and explicitly declaring Recharts' react-is peer; audit returned zero vulnerabilities.
+Initial limitation: browser service initialization failed. This was resolved during the UI refinements below; focused browser checks subsequently passed. Broader automated browser coverage remains future work.
 
 ## Phase 8 — Final validation
 Commands: .venv/bin/pytest -q; .venv/bin/ruff check backend scripts; npm run lint; npm run typecheck; npm test; npm run build. Local Uvicorn server health and built root checked by HTTP. Read README for reproducible setup, docs/ALGORITHMS.md for correctness/complexity and docs/SYLLABUS_MAPPING.md for official mapping.
 
-Pending: browser screenshot/responsive/manual interaction checks when the desktop browser service is restored; optional full-month scalability, process memory profiling, disk-backed sessionization and persistent mining history. These are not represented as completed work.
+Remaining work: full-month scalability, process memory profiling, disk-backed sessionization, persistent mining history and a broader automated browser regression suite. Focused manual browser and compact-layout checks were completed during later UI refinements.
 
 Final data checks: overview status counts sum to 9,978 requests, HTTP errors remain present, navigation has observed edges, two real processed datasets are available, and all 90 benchmark rows reload from persistent storage.
 
@@ -68,3 +70,18 @@ Final browser verification also covered the dark palette, restored light appeara
 
 ## Brand icon refinement — 30 November 2026
 Replaced the blue waveform with a custom monochrome SVG representing three log entries. The sidebar and favicon use the same vector asset at frontend/public/logscope.svg. No generated raster asset or new dependency is needed.
+
+## Project report refresh — 1 December 2026
+Added a consolidated academic report in Markdown and Word, with native source footnotes, measured NASA/BMS mining and sorting tables, a manageable exact-coverage comparison, sampling accuracy/speedup, architecture, UI/API details, syllabus mapping, reproducibility and explicit limitations. Tables were derived from existing JSON results, without rerunning or replacing benchmarks. Current backend and frontend tests were rerun: 71 and 13 pass, respectively. Added a documentation index and corrected stale top-level UI/browser-verification descriptions. The report explicitly records static-extension heuristic limitations and missing historical per-run hardware metadata.
+
+Final report QA: the 12-page Word export was rendered with the bundled office runtime and every page inspected. Table wrapping and sampling-table pagination were corrected. Six native source footnotes and local documentation links pass structural checks. Benchmark JSON/CSV files were not modified.
+
+## Local shell launcher — 2 December 2026
+Added executable run.sh and standard-library scripts/manage.py with setup/start/run/stop/restart/status/build/logs/clear-cache commands. The launcher uses the configured .venv, reads .env as data without shell evaluation, and creates a default settings file only when absent. Server identity uses checkout cwd, the Uvicorn application argument and Linux kernel start time, supporting manually launched project instances while preserving unrelated servers. Startup is health-checked and serialized; port conflicts are rejected. SIGTERM shutdown has a bounded grace period before signalling the same process again. Cleanup targets known local caches without removing source data, results, environments or dependencies. Added host/port/venv options in backend/config.py, documented environment handling and Make targets, and isolated lifecycle/cache-safety tests. The production frontend is built on setup or explicitly with the build command (automatically if missing at start).
+
+Launcher validation: all 79 backend tests pass, Ruff passes, and bash -n run.sh passes. Isolated tests cover .env parsing without shell evaluation, exported-variable precedence, restart/idempotent start, port conflicts, manual Uvicorn detection, unrelated-checkout protection, malformed-config shutdown, and cache/symlink preservation. A read-only status check reports that the current checkout server is stopped; no existing user server was stopped or restarted during this task.
+
+## Documentation reader refinement — 2 December 2026
+Replaced the raw document dropdown with a grouped, searchable topic library, descriptive document headers, estimated reading times and source labels. Added stable, duplicate-safe section anchors and an active contents index; heading discovery ignores fenced code. Wide screens use a sticky section rail, smaller screens a contents disclosure, and phones a scrollable topic strip. The architecture now has an accessible visual pipeline summary while its complete Mermaid definition remains available in a disclosure. Condensed the architecture introduction and removed duplicate reader titles. Dataset selection and completed job banners are hidden in Documentation; active jobs retain their controls. No analytics, datasets or benchmark results were changed.
+
+Validation: all 15 frontend tests pass, including heading-anchor/fence handling, architecture-summary/source preservation and existing HTML/link escaping. ESLint and the TypeScript/production build pass (Vite retains its existing large-bundle warning). Browser checks covered topic search, document switching, an ECLAT section jump, light/dark appearance and a 390px phone viewport; document scroll width equalled client width (375px). Restored the default viewport and original dark appearance. Preview: results/documentation-reader.jpg. The existing healthy local server continues to serve the rebuilt frontend without a restart.

@@ -11,3 +11,7 @@
 - Uploaded files are untrusted; keep the server local. Query stripping reduces sensitive content but endpoint paths may still contain personal information.
 - Educational examples are controlled fixtures, clearly separated from real measured experiments.
 - UI pagination displays rows in local pages; some endpoints compute small full aggregates before returning them. Full-scale distributed analytics and multiple-user deployments are out of scope.
+
+- Static-resource filtering uses an extension set in backend/pipeline/cleaner.py. It excludes common image/script/style extensions, but .xbm and .mpg are currently retained. Interpret “behavioral pages” as filtered resources, not a guarantee of HTML-only visits.
+- Historical benchmark rows do not store CPU model, operating-system build or per-run measurement timestamps. Seeds, actual input sizes, thresholds, operations and results are recorded, but timings are not hardware-normalized. The documentation update reuses those saved timings rather than silently generating replacement experiments.
+- Focused manual browser checks passed after the initial browser-service outage. They do not constitute an exhaustive automated end-to-end or accessibility regression suite.

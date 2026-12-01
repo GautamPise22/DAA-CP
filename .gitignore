@@ -38,3 +38,6 @@ datasets/processed/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Launcher PID metadata, lock and local server log
+.logscope/

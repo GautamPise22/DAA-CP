@@ -4,6 +4,9 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SERVER_HOST = os.getenv("LOGSCOPE_HOST", "127.0.0.1")
+SERVER_PORT = int(os.getenv("LOGSCOPE_PORT", "8000"))
+VENV_DIR = Path(os.getenv("LOGSCOPE_VENV", ROOT / ".venv")).resolve()
 DATA_DIR = Path(os.getenv("LOGSCOPE_DATA_DIR", ROOT / "datasets")).resolve()
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"

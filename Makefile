@@ -15,3 +15,17 @@ test:
 lint:
 	.venv/bin/ruff check backend scripts
 	cd frontend && npm run lint && npm run typecheck
+
+.PHONY: start stop restart status clear-cache logs
+start:
+	./run.sh start
+stop:
+	./run.sh stop
+restart:
+	./run.sh restart
+status:
+	./run.sh status
+clear-cache:
+	./run.sh clear-cache
+logs:
+	./run.sh logs

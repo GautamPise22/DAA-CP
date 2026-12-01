@@ -247,41 +247,43 @@ export default function App() {
               <h1>{page}</h1>
               <p>{descriptions[page]}</p>
             </div>
-            <label className="dataset-picker">
-              <span>
-                <Database size={13} /> Working dataset
-              </span>
-              <select
-                aria-label="Active dataset"
-                disabled={busy}
-                value={dataset}
-                onChange={(e) => {
-                  setDataset(e.target.value);
-                  setMining(null);
-                  setOptimization(null);
-                  setSampling(null);
-                }}
-              >
-                <option value="">Choose a dataset</option>
-                {catalog.data?.datasets.map((d: any) => (
-                  <option key={d.id} value={d.id}>
-                    {d.name.startsWith("NASA")
-                      ? "NASA · " +
-                        (d.report.parsed_records || 0).toLocaleString() +
-                        " requests"
-                      : d.name.startsWith("BMS")
-                        ? "BMS WebView · " +
-                          d.report.total_sessions.toLocaleString() +
-                          " sessions"
-                        : d.name}{" "}
-                    · {d.id.slice(0, 6)}
-                  </option>
-                ))}
-              </select>
-            </label>
+            {page !== "Documentation" && (
+              <label className="dataset-picker">
+                <span>
+                  <Database size={13} /> Working dataset
+                </span>
+                <select
+                  aria-label="Active dataset"
+                  disabled={busy}
+                  value={dataset}
+                  onChange={(e) => {
+                    setDataset(e.target.value);
+                    setMining(null);
+                    setOptimization(null);
+                    setSampling(null);
+                  }}
+                >
+                  <option value="">Choose a dataset</option>
+                  {catalog.data?.datasets.map((d: any) => (
+                    <option key={d.id} value={d.id}>
+                      {d.name.startsWith("NASA")
+                        ? "NASA · " +
+                          (d.report.parsed_records || 0).toLocaleString() +
+                          " requests"
+                        : d.name.startsWith("BMS")
+                          ? "BMS WebView · " +
+                            d.report.total_sessions.toLocaleString() +
+                            " sessions"
+                          : d.name}{" "}
+                      · {d.id.slice(0, 6)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
           </div>
           <ErrorBox error={error || catalog.error} />
-          {job && (
+          {job && (page !== "Documentation" || busy) && (
             <div className={"job " + (!busy ? "finished" : "")}>
               <div>
                 <strong>{jobPage}</strong> · {job.message}{" "}
