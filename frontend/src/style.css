@@ -2614,3 +2614,151 @@ nav button {
 .docs-search {
   flex-direction: row;
 }
+
+/* Navigation focus uses orange as interaction feedback, not a response status. */
+.graph-focus-toolbar,
+.graph-selection-details,
+.graph {
+  --graph-focus: #c65b05;
+  --graph-focus-text: #a14100;
+  --graph-focus-bg: #fff2e4;
+}
+[data-theme="dark"]
+  :is(.graph-focus-toolbar, .graph-selection-details, .graph) {
+  --graph-focus: #ff9f43;
+  --graph-focus-text: #ffd1a3;
+  --graph-focus-bg: #442a18;
+}
+.graph-focus-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.graph-focus-toolbar > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.graph-focus-toolbar i {
+  display: block;
+  width: 20px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--graph-focus);
+  flex-shrink: 0;
+}
+.graph-selection-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 20px;
+  background: var(--graph-focus-bg);
+  border: 1px solid var(--graph-focus);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+.graph-selection-details span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--graph-focus-text);
+  margin-bottom: 7px;
+}
+.graph-selection-details strong {
+  display: block;
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.graph-transition-count strong {
+  font-size: 24px;
+}
+.graph .react-flow__node.navigation-page {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  background: var(--surface);
+  color: var(--text);
+  transition:
+    opacity 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.graph-page-name {
+  display: block;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+.graph-page-count {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.graph .react-flow__node.navigation-page.is-focused {
+  border: 2px solid var(--graph-focus);
+  background: var(--graph-focus-bg);
+  box-shadow:
+    0 0 0 5px color-mix(in srgb, var(--graph-focus) 18%, transparent),
+    0 8px 22px #0002;
+  opacity: 1;
+  font-size: 17px;
+}
+.graph .is-focused .graph-page-name {
+  font-weight: 700;
+}
+.graph-node-role {
+  display: block;
+  color: var(--graph-focus-text);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.graph .react-flow__node.is-muted {
+  opacity: 0.32;
+}
+.graph .react-flow__edge.is-muted {
+  opacity: 0.12;
+}
+.graph .react-flow__edge.is-focused {
+  opacity: 1;
+}
+.graph .react-flow__edge.is-focused .react-flow__edge-path {
+  filter: drop-shadow(
+    0 0 3px color-mix(in srgb, var(--graph-focus) 45%, transparent)
+  );
+}
+.graph .react-flow__edge:focus-visible .react-flow__edge-path {
+  stroke: var(--graph-focus);
+  stroke-width: 4;
+}
+.graph .react-flow__edge-interaction {
+  cursor: pointer;
+}
+.graph-help {
+  margin: 14px 0 0;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .graph-selection-details {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+  .graph {
+    height: 520px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .graph .react-flow__node.navigation-page {
+    transition: none;
+  }
+}
