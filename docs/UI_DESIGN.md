@@ -18,6 +18,8 @@ Overview presents the total request count first, followed by anonymous hosts, be
 ## Interaction
 Use 10–12px radii on controls, 16px on inset choices, and 22px on major surfaces. Transitions last 150–280ms; content changes use a small fade, and press feedback is restrained. Respect reduced motion. On narrow screens, a menu opens the complete navigation instead of squeezing nine destinations into a scrolling strip. Forms keep labelled fields and keyboard focus rings. All visual summaries use actual API values.
 
+The header's "On-device" context uses a compact, theme-aware pill so local processing is easy to recognize without implying a remote service connection.
+
 ## Brand mark
 The current sidebar and favicon use one monochrome SVG representing three log entries: frontend/public/logscope.svg. It replaces the earlier blue waveform icon. Navigation symbols retain their category colours independently of the brand mark.
 
