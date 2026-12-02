@@ -22,6 +22,8 @@ The header's "On-device" context uses a compact, theme-aware pill so local proce
 
 Header icon controls retain a subtle hover surface in dark mode, consistent with the navigation controls.
 
+Keyboard focus rings use the active theme's accent so focused controls remain visible in both light and dark appearances.
+
 ## Brand mark
 The current sidebar and favicon use one monochrome SVG representing three log entries: frontend/public/logscope.svg. It replaces the earlier blue waveform icon. Navigation symbols retain their category colours independently of the brand mark.
 

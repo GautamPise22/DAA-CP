@@ -101,3 +101,6 @@ Styled the existing "On-device" header context as a compact, theme-aware badge w
 
 ## Dark header interaction polish — 2 December 2026
 Added a restrained hover surface to header icon controls in dark mode so pointer feedback is consistent with the sidebar. Updated the interface design notes.
+
+## Theme-aware keyboard focus — 2 December 2026
+Made the existing keyboard focus ring use a theme-specific accent color for consistent visibility in light and dark appearance. Updated the interface design notes.

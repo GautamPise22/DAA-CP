@@ -17,6 +17,7 @@
   --red: #d73535;
   --purple: #8952d1;
   --teal: #148794;
+  --focus-ring: #007aff65;
   --curve: cubic-bezier(0.22, 0.68, 0, 1.01);
   background: var(--bg);
   color: var(--text);
@@ -129,7 +130,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 summary:focus-visible {
-  outline: 3px solid #007aff65;
+  outline: 3px solid var(--focus-ring);
   outline-offset: 3px;
 }
 .skip-link {
@@ -1708,6 +1709,7 @@ footer {
   --red: #ff7777;
   --purple: #ba96f3;
   --teal: #6ac7d2;
+  --focus-ring: #409cff80;
   background: var(--bg);
   color: var(--text);
 }
