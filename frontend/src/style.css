@@ -1735,6 +1735,9 @@ footer {
 [data-theme="dark"] nav button:hover {
   background: #2b2b30;
 }
+[data-theme="dark"] .header-right button:hover {
+  background: #2b2b30;
+}
 [data-theme="dark"] nav button.selected {
   background: #007aff;
 }

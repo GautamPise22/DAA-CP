@@ -98,3 +98,6 @@ Guide validation: executed the standalone mining reproduction snippet and checke
 
 ## Header UI polish — 2 December 2026
 Styled the existing "On-device" header context as a compact, theme-aware badge with a subtle accent marker. Updated the interface design notes; no application behavior or analytics changed.
+
+## Dark header interaction polish — 2 December 2026
+Added a restrained hover surface to header icon controls in dark mode so pointer feedback is consistent with the sidebar. Updated the interface design notes.
